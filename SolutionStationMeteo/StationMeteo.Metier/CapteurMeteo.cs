@@ -12,6 +12,27 @@ namespace StationMeteo.Metier
         private double _temperature;
         private int _humidite;
 
+        /// <summary>
+        /// Le constructeur de nom
+        /// </summary>
+        /// <param name="nom">type string</param>
+        public CapteurMeteo(string nom)
+        {
+            Nom = nom;
+        }
+
+        /// <summary>
+        /// Initialise un capteur météo avec un nom, une température et un taux d'humidité
+        /// </summary>
+        /// <param name="nom">type string</param>
+        /// <param name="temperature">type double</param>
+        /// <param name="humidite">type int</param>
+        public CapteurMeteo(string nom, double temperature, int humidite) : this(nom)
+        {
+            Temperature = temperature;
+            Humidite = humidite;
+        }
+
 
         /// <summary>
         /// Methode qui retourne true si la chaîne passée en 
@@ -81,14 +102,14 @@ namespace StationMeteo.Metier
 
         /// <summary>
         ///  Propriété de l'attribut Humidite
-        ///   <exception></exception>
+        ///  <exception>ArgumentOutOfRangeException("Doit être entre 0 et 100 %")</exception>
         /// </summary>
         public int Humidite
         {
             get => _humidite;
             private set
             {
-                if (value < 0|| value >100)
+                if (value < 0 || value > 100)
                 {
                     throw new ArgumentOutOfRangeException("Doit être entre 0 et 100 %");
                 }
