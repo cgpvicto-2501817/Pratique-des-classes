@@ -11,6 +11,16 @@
         private int _humidite;
 
 
+        private string _nom;
+
+        public string Nom
+        {
+            get => _nom;
+            private set
+            {
+                _nom = value;
+            }
+        }
 
         /// <summary>
         /// Methode qui retourne true si la chaîne passée en 
@@ -30,6 +40,35 @@
             return false;
 
         }
+
+        
+
+        public string Nom 
+        {
+            get => _nom;
+            private set
+            { 
+
+                _nom = value;
+            }
+        }
+        public double Temperature 
+        { get => _temperature;
+           private set
+            {
+
+                _temperature = value;
+            }
+        }
+        public int Humidite 
+        { get => _humidite; 
+           private  set 
+            {
+                _humidite = value; 
+            }
+        }
+
+
 
     }
 }
