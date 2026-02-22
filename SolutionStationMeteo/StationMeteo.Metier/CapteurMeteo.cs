@@ -13,6 +13,7 @@ namespace StationMeteo.Metier
         private int _humidite;
 
         /// <summary>
+        /// 
         /// Le constructeur de nom
         /// </summary>
         /// <param name="nom">type string</param>
